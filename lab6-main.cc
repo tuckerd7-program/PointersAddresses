@@ -20,8 +20,7 @@ int main() {
     cout << endl;
 
     // TO-DO: Change the amount field for the object pointed to by myRecordPtr2
-    myRecordPtr2 = new BankRecord("Paul", 172.50);
-
+    myRecordPtr2 -> SetAmount(172.50);
     cout << "Print Bank Record 1 AFTER changing the amount for Bank Record 2:" << endl;
     // TO-DO: Add a line to (AGAIN) print the object's contents pointed to by myRecordPtr1
     (*myRecordPtr1).Print();
@@ -29,7 +28,7 @@ int main() {
 
     cout << "Print the two ADDRESSES:" << endl;
     // TO-DO: Add two lines to print the addresses of the two pointers
-    // ...
+    
     // ...
 
     // TO-DO: Deallocation the object pointed to by myRecordPtr1
