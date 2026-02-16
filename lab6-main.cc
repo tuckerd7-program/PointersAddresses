@@ -28,7 +28,8 @@ int main() {
 
     cout << "Print the two ADDRESSES:" << endl;
     // TO-DO: Add two lines to print the addresses of the two pointers
-    
+    cout << &myRecordPtr1 << endl;
+    cout << &*myRecordPtr1 << endl;
     // ...
 
     // TO-DO: Deallocation the object pointed to by myRecordPtr1
