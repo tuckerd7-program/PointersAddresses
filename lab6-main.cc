@@ -14,10 +14,10 @@ int main() {
     // ...
     // ...
 	myRecordPtr1 = new BankRecord("Paul", 120.20);
-	myRecordPtr2 = 
+	myRecordPtr2 = myRecordPtr1;
     cout << "Print Bank Record 1 before changing the amount:" << endl;
     // TO-DO: Add a line to print the object's contents pointed to by myRecordPtr1
-    // ...
+    cout << myRecordPtr1;
     cout << endl;
 
     // TO-DO: Change the amount field for the object pointed to by myRecordPtr2

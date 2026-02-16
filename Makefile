@@ -1,9 +1,9 @@
 CFLAGS=-c -I.
 
-all:  lab5-main.exe
+all:  lab6-main.exe
 
 lab5-main.exe:  BankRecord.o  lab5-main.o
-	g++ BankRecord.o lab5-main.o  -o $@
+	g++ BankRecord.o lab6-main.o  -o $@
 
 BankRecord.o: BankRecord.cc BankRecord.h
 	g++ $(CFLAGS) $<
